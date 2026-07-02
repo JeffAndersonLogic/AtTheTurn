@@ -1,0 +1,63 @@
+/* AtTheTurn — Brand Tokens
+   Locked palette + type system. Do not introduce new colors outside
+   this file — add new roles here first, then reference the variable. */
+
+:root {
+  /* Color */
+  --color-blackened-steel: #1A1C1D; /* primary background */
+  --color-antique-gold: #C9A46A;    /* primary accent, CTAs, key data */
+  --color-clean-paper: #FFFDF7;     /* primary text on dark, card bg */
+  --color-fairway-green: #1B3A2D;   /* section divider, secondary surface */
+  --color-aged-iron: #5A5F5C;       /* secondary text, muted labels */
+  --color-electric-blue: #3F6DF6;   /* functional accent: links, active states */
+
+  /* Semantic aliases */
+  --bg-primary: var(--color-blackened-steel);
+  --bg-surface: var(--color-fairway-green);
+  --text-primary: var(--color-clean-paper);
+  --text-muted: var(--color-aged-iron);
+  --accent: var(--color-antique-gold);
+  --link: var(--color-electric-blue);
+
+  /* Type */
+  --font-display: 'Manrope', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --space-6: 64px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+a {
+  color: var(--link);
+}
+
+button {
+  font-family: var(--font-body);
+}
